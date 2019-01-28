@@ -6,6 +6,6 @@ Building the application from source code requires considerable experience with 
 
 1.  Download and install the **boost** libraries.  Details https://github.com/JamesBremner/fl18605759/wiki/Build-Boost-Libraries
 
-1.  Set codeblocks global variables to point to the external code and libraries installed in the above steps.  You will need boost.
+1.  Set codeblocks global variables to point to the boost libraries installed in the above step.
 
 1. Build the project
